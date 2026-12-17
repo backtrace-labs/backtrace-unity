@@ -1,5 +1,19 @@
 # Backtrace Unity Release Notes
 
+## Version 3.17.2
+
+Improvements
+- Android: Updated the bundled native libraries to backtrace-android 3.16.0. The bundled OpenSSL moves from 1.1.1o to 3.5.10 (LTS), and native crash uploads over TLS 1.3 now offer the hybrid post-quantum key exchange `X25519MLKEM768`.
+- Android: `libbacktrace-native.so` no longer exports OpenSSL symbols.
+
+Bugfixes
+- Windows: Fixed native crash and ANR reports that did not include the files configured in `AttachmentPaths` or the breadcrumbs file.
+
+Upgrade notes
+- Android: `libbacktrace-native.so` grows by 2-17% depending on ABI.
+- Android: Uploads to Backtrace-hosted endpoints are not affected. For native crash uploads, a self-hosted server can no longer be reached if it presents a DSA or SHA-1-signed certificate, or only offers Camellia, ARIA, SEED or IDEA cipher suites.
+
+
 ## Version 3.17.1
 
 Improvements
