@@ -1,5 +1,11 @@
 # Backtrace Unity Release Notes
 
+## Version 3.17.2
+
+Bugfixes
+- Windows: Fixed native crash and ANR reports that did not include the files configured in `AttachmentPaths` or the breadcrumbs file.
+
+
 ## Version 3.17.1
 
 Improvements
